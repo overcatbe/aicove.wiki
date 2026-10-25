@@ -1,0 +1,17 @@
+**AIcove**
+
+- [Start here](Home)
+- [What's new](Changes)
+- [Chat](Chat)
+- [Agents](Agents)
+- [Writing](Writing)
+- [Personas](Personas)
+- [Launchers](Launchers)
+- [Letting a model use your files](Letting-a-model-use-your-files)
+- [Tools](Tools)
+- [Keyboard](Keyboard)
+- [Passwords](Passwords)
+- [Settings](Settings)
+- [From a terminal](From-a-terminal)
+- [Where things are](Where-things-are)
+- [When something doesn't work](When-something-doesn-t-work)
