@@ -25,7 +25,7 @@ and stops. While you write, nothing runs.
   and bold as `*italics*` and `**bold**`. Changed text is saved once a minute, on **Ctrl+S**,
   and when you go to another chapter or tab or close the window. A model always reads the text
   as it is in the editor when you ask, saved or not.
-- **New chapter** goes after the selected one; ▲ ▼ move it; **Done** marks it finished for now
+- **New chapter** goes at the end; ▲ ▼ move it; **Done** marks it finished for now
   (and tells you when its story memory is out of date; it starts nothing); **Remember** reads
   it into the story memory; **Cast…** picks who is in the chapter (see Story memory);
   **Delete** moves it to the project's `.trash` folder.

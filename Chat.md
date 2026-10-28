@@ -39,8 +39,8 @@ chats of the one you picked; on the right the chat.
 - **▸ Thinking** opens what a thinking model considered before answering. It is kept with the
   answer but never sent back to the model.
 
-Every chat is a file in the persona's folder, `~/AIcove/personas/<persona>/chats/`. Deleted
-chats go to `~/AIcove/personas/.trash/chats/`. **Rename…** changes a chat's title; new chats are
+Every chat is a file in the persona's folder, `~/AIcove/personas/<persona>/chats/`. **Delete**
+removes a chat for good. **Rename…** changes a chat's title; new chats are
 named after their first message.
 
 - A persona with file access shows its steps in the chat: **▸ Read /etc/fstab**, **▸ Looked into
